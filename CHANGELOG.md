@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.3] - 2026-11-29
+
 ### Added
 
 - Short options `-t`, `-c`, `-e`, `-f`, `-m` and `-i` for `--top-level`,
@@ -161,7 +163,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release.
 
-[Unreleased]: https://github.com/johanhedin/rrcc/compare/v1.5.2...HEAD
+[Unreleased]: https://github.com/johanhedin/rrcc/compare/v1.5.3...HEAD
+[1.5.3]: https://github.com/johanhedin/rrcc/compare/v1.5.2...v1.5.3
 [1.5.2]: https://github.com/johanhedin/rrcc/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/johanhedin/rrcc/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/johanhedin/rrcc/compare/v1.4.0...v1.5.0

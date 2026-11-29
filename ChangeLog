@@ -1,10 +1,11 @@
-* Sun Nov 29 2026 Johan Hedin - 1.x.x (not released yet)
+* Sun Nov 29 2026 Johan Hedin - 1.5.3
 - Rename --allow-symlinks-outside to --follow-symlinks, which fits the
   help text
 - Add short options -t, -c, -e, -f, -m and -i for --top-level, --checksum,
   --extra, --follow-symlinks, --max-age and --ignore-modules
+- Keep argparse's colored help on Python 3.14
 - Remove Fedora 43 from the test suite
-- Add Fedora 45 to the the test suite
+- Add Fedora 45 to the test suite
 
 * Mon Sep 28 2026 Johan Hedin - 1.5.2
 - Understand "fancy" directory listings for --top-level
