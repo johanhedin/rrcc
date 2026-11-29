@@ -37,10 +37,10 @@ jobs:
             image: docker.io/rockylinux/rockylinux:9
           - name: rockylinux:10
             image: docker.io/rockylinux/rockylinux:10
-          - name: fedora:43
-            image: registry.fedoraproject.org/fedora:43
           - name: fedora:44
             image: registry.fedoraproject.org/fedora:44
+          - name: fedora:45
+            image: registry.fedoraproject.org/fedora:45
     container:
       image: ${{ matrix.image }}
     steps:

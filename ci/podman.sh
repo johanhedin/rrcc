@@ -12,7 +12,7 @@ set -u
 cd "$(dirname "$0")/.." || exit 2
 
 # Keep in sync with the matrix in .github/workflows/ci.yml
-ALL="rockylinux:8 rockylinux:9 rockylinux:10 fedora:43 fedora:44"
+ALL="rockylinux:8 rockylinux:9 rockylinux:10 fedora:44 fedora:45"
 
 image_ref() {
     case $1 in
